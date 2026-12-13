@@ -2,6 +2,14 @@
 
 Plugin VST3/AU para macOS (Apple Silicon + Intel) y VST3 para Windows (**sin probar todavía**, ver [`plan_win.md`](plan_win.md)) que genera **backverb** (reverb inversa) y **stutters** a partir de la voz grabada en el DAW. Latencia reportada: **0 muestras**; la señal en directo pasa intacta.
 
+## Descargar
+
+**macOS (Apple Silicon + Intel, macOS 11+)**: descarga `SauceVoxFX-<versión>-macOS.pkg` desde [Releases](https://github.com/LlomenYT/saucevox-fx/releases/latest). Instala el VST3 en `/Library/Audio/Plug-Ins/VST3` y el AU en `/Library/Audio/Plug-Ins/Components`.
+
+> El instalador **no está firmado ni notarizado**. Si macOS lo bloquea, haz clic derecho sobre el `.pkg` → **Abrir**, o ve a **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**.
+
+**Windows**: todavía no hay instalador; compílalo siguiendo [`plan_win.md`](plan_win.md).
+
 ## Flujo de trabajo
 
 1. Inserta SauceVox FX en la pista de voz.
