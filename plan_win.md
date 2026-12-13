@@ -86,7 +86,7 @@ mkdir test_out
 .\build\SauceVoxTests_artefacts\Release\SauceVoxTests.exe test_out
 ```
 
-- Todas las líneas deben salir en verde/OK y el programa debe terminar sin fallos.
+- Todas las líneas deben salir como `[ OK ]` (ninguna `[FAIL]`) y al final debe aparecer `ALL TESTS PASSED`.
 - En `test_out\` se generan capturas PNG de la interfaz: ábrelas y comprueba que se ven bien (textos legibles, nada cortado ni solapado; en Windows la fuente por defecto es distinta a la de Mac).
 
 ## 7. Checklist de pruebas en el DAW
