@@ -1,6 +1,6 @@
 # SauceVox FX  ·  by skinboy.pro
 
-Plugin VST3/AU para macOS (Apple Silicon + Intel) que genera **backverb** (reverb inversa) y **stutters** a partir de la voz grabada en el DAW. Latencia reportada: **0 muestras**; la señal en directo pasa intacta.
+Plugin VST3/AU para macOS (Apple Silicon + Intel) y VST3 para Windows (**sin probar todavía**, ver [`plan_win.md`](plan_win.md)) que genera **backverb** (reverb inversa) y **stutters** a partir de la voz grabada en el DAW. Latencia reportada: **0 muestras**; la señal en directo pasa intacta.
 
 ## Flujo de trabajo
 
@@ -28,6 +28,8 @@ Plugin VST3/AU para macOS (Apple Silicon + Intel) que genera **backverb** (rever
 
 ## Compilar
 
+### macOS
+
 ```sh
 brew install cmake
 git clone --recurse-submodules https://github.com/<tu-usuario>/<tu-fork>.git
@@ -39,6 +41,10 @@ cmake --build build --config Release --target SauceVoxFX_VST3 SauceVoxFX_AU
 ```
 
 El VST3 se copia automáticamente a `~/Library/Audio/Plug-Ins/VST3/SauceVox FX.vst3`.
+
+### Windows
+
+Compila con Visual Studio 2022 siguiendo [`plan_win.md`](plan_win.md). Aún no se ha probado en Windows: si lo pruebas, reporta el resultado en un issue.
 
 ## Haz tu propia versión (fork)
 
