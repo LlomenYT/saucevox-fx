@@ -63,6 +63,8 @@ Este repo está pensado para que lo forkees y lo adaptes a tu gusto.
 4. Ejecuta los tests (`SauceVoxTests`) tras tus cambios para comprobar que la latencia sigue en 0 y que ambos modos renderizan.
 5. Si quieres proponer mejoras al original, abre un Pull Request desde tu fork.
 
-### Licencia de JUCE
+## Licencia
 
-JUCE se distribuye bajo AGPLv3 o licencia comercial. Si publicas o vendes tu versión, revisa los [términos de JUCE](https://juce.com/legal/juce-8-licence/) y elige la licencia adecuada.
+Este proyecto se distribuye bajo la licencia **GNU AGPLv3** (ver [`LICENSE`](LICENSE)), la misma que la versión libre de JUCE. Puedes forkearlo, modificarlo y redistribuirlo, siempre que tu versión publique también su código bajo AGPLv3.
+
+Si quieres distribuir una versión de código cerrado, necesitas una [licencia comercial de JUCE](https://juce.com/legal/juce-8-licence/).
