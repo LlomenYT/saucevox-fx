@@ -1,0 +1,11 @@
+# Build
+build/
+cmake-build-*/
+*_artefacts/
+
+# macOS / IDEs
+.DS_Store
+.vscode/
+.idea/
+*.xcuserstate
+xcuserdata/
